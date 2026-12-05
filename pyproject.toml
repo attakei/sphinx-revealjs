@@ -133,6 +133,9 @@ ignore = ["D004"]
 ignore-path = [
 	"*.egg-info",".tox",".venv","var",
 	"doc/_build,demo/_build",
+  # For extended options of image node.
+  "demo/index.rst",
+  "demo/_sections/interactive-content.rst",
 	"doc/changes/2.x.rst",  # TODO: Ignore until fixed PyCQA/doc8#162
 ]
 ignore-path-errors = [

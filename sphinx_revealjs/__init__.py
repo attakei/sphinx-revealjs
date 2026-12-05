@@ -133,6 +133,7 @@ def setup(app: Sphinx):
     app.add_html_theme("revealjs-basic", str(get_theme_path("revealjs-basic")))
     app.add_html_theme("revealjs-simple", str(get_theme_path("revealjs-simple")))
     app.setup_extension("sphinx_revealjs._ext.highlightings")
+    app.setup_extension("sphinx_revealjs._ext.lightbox")
     app.setup_extension("sphinx_revealjs._ext.notes")
     return {
         "version": __version__,

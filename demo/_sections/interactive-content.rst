@@ -127,3 +127,18 @@ Using ``container`` directive, you can work stack layouting.
       .. image:: https://picsum.photos/300/450
 
       .. image:: https://picsum.photos/400/400
+
+Lightbox
+--------
+
+.. code-block:: rst
+
+   .. image:: https://attakei.github.io/the-slide/_images/ogp/index.png
+      :width: 50%
+      :lightbox:
+
+.. revealjs-break::
+
+.. image:: https://attakei.github.io/the-slide/_images/ogp/index.png
+   :width: 50%
+   :lightbox:
