@@ -119,7 +119,7 @@ class RevealjsSlideTranslator(HTML5Translator):
             return
         self.body.append("</section>\n")
 
-    def visit_comment(self, node: Element):
+    def visit_comment(self, node: Element):  # type: ignore[override]
         """Begin ``comment`` node.
 
         comment node render as speaker note.

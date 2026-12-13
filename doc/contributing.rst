@@ -12,10 +12,10 @@ Contribute code
 Local development environment
 -----------------------------
 
-This is base spec for development by author( ``attakei`` ) on 2022/08/27.
+This is base spec for development by author( ``attakei`` ) on 2026/12/13.
 
 * Arch Linux
-* Python 3.9 (using uv)
+* Python 3.10 (using uv)
 * Installed `pre-commit <https://pre-commit.com/>`_ globally
 
 Setting up repo
