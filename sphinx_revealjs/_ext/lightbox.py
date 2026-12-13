@@ -16,7 +16,7 @@ from .. import __version__ as core_version
 logger = getLogger(__name__)
 
 
-def append_image_options(app: Sphinx, config: Config):
+def append_lightbox_options():
     images.Image.option_spec["lightbox"] = directives.unchanged
     images.Figure.option_spec["lightbox"] = directives.unchanged
     _run = images.Image.run
@@ -50,7 +50,7 @@ def visit_image(self, node: nodes.image):
 
 def setup(app: Sphinx):
     """Entrypoint."""
-    app.connect("config-inited", append_image_options)
+    append_lightbox_options()
     app.connect("config-inited", try_append_video_options)
     app.add_node(
         nodes.image,
