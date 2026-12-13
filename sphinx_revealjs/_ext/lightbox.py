@@ -18,6 +18,7 @@ logger = getLogger(__name__)
 
 def append_image_options(app: Sphinx, config: Config):
     images.Image.option_spec["lightbox"] = directives.unchanged
+    images.Figure.option_spec["lightbox"] = directives.unchanged
     _run = images.Image.run
 
     def run(self: images.Image):
