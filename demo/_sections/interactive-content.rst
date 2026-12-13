@@ -142,3 +142,15 @@ Lightbox
 .. image:: https://attakei.github.io/the-slide/_images/ogp/index.png
    :width: 50%
    :lightbox:
+
+.. revealjs-break::
+
+.. code-block:: rst
+
+   .. figure:: https://attakei.github.io/the-slide/_images/ogp/index.png
+      :width: 50%
+      :lightbox:
+
+.. figure:: https://attakei.github.io/the-slide/_images/ogp/index.png
+   :width: 50%
+   :lightbox:
