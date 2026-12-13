@@ -137,6 +137,7 @@ ignore-path = [
   "demo/index.rst",
   "demo/_sections/interactive-content.rst",
 	"doc/changes/2.x.rst",  # TODO: Ignore until fixed PyCQA/doc8#162
+  "tests/",
 ]
 ignore-path-errors = [
 	"CHANGELOG.rst;D000",
