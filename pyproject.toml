@@ -68,6 +68,7 @@ test = [
     "pytest",
     "python-magic",
     "Sphinx[test]>=4.0",
+    "sphinxcontrib-video>=0.4.2",
 ]
 doc = [
     "oEmbedPy",

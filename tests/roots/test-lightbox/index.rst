@@ -20,3 +20,11 @@ Second content
 
 .. figure:: ./dummy.png
    :lightbox:
+
+Sub 1-2
+-------
+
+Second content
+
+.. video:: ./dummy.mp4
+   :lightbox:

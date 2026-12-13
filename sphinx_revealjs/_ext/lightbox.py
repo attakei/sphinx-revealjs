@@ -29,6 +29,11 @@ def append_image_options(app: Sphinx, config: Config):
     images.Image.run = run
 
 
+def try_append_video_options(app: Sphinx, config: Config):
+    if "sphinxcontrib.video" in app.extensions:
+        app.setup_extension("sphinx_revealjs._ext.sphinxcontrib.video")
+
+
 def visit_image(self, node: nodes.image):
     super(type(self), self).visit_image(node)
     if self.body[-1].strip().endswith("/>"):
@@ -46,6 +51,7 @@ def visit_image(self, node: nodes.image):
 def setup(app: Sphinx):
     """Entrypoint."""
     app.connect("config-inited", append_image_options)
+    app.connect("config-inited", try_append_video_options)
     app.add_node(
         nodes.image,
         override=True,

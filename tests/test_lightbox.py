@@ -18,3 +18,7 @@ def test_build(app: SphinxTestApp, status, warning):  # noqa
     images = soup.find_all("img")
     for img in images:
         assert "data-preview-image" in img.attrs
+    videos = soup.find_all("video")
+    assert videos
+    for elm in videos:
+        assert "data-preview-video" in elm.attrs
