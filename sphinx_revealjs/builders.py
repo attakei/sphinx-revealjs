@@ -18,6 +18,7 @@ from .contexts import RevealjsPlugin, RevealjsProjectContext
 from .utils import get_internal_static_path, static_resource_uri
 
 if TYPE_CHECKING:
+    from collections.abc import Set
     from typing import Any, Optional
 
     from sphinx.application import Sphinx
@@ -37,7 +38,7 @@ class RevealjsHTMLBuilder(StandaloneHTMLBuilder):
     """
 
     name = "revealjs"
-    default_translator_class = RevealjsSlideTranslator
+    default_translator_class = RevealjsSlideTranslator  # type: ignore[assignment]
     search = False
 
     def __init__(self, app, env: BuildEnvironment):  # noqa: D107
@@ -144,7 +145,7 @@ class RevealjsHTMLBuilder(StandaloneHTMLBuilder):
             configs.append(self.revealjs_slide.content)
         return configs
 
-    def prepare_writing(self, docnames: set[str]):
+    def prepare_writing(self, docnames: Set[str]):
         super().prepare_writing(docnames)
         self.events.emit("revealjs:ready-for-writing", self.globalcontext)
 
