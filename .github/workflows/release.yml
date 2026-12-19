@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: aquaproj/aqua-installer@966f80266c2191b1b85ff936343ebb7b6d5b9ac1 # v4.2.1
         with:
-          aqua_version: v2.66.2
+          aqua_version: v2.66.5
       - name: Build packages
         run: |
           uv run tools/fetch_revealjs.py
